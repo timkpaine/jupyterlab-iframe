@@ -39,7 +39,7 @@ jobs:
           version: "3.10"
 
       - name: Setup Node.js
-        uses: actions-ext/node/setup@8bcebee998923fcc26f5854b4fd05ea378b58262
+        uses: actions-ext/node/setup@fa3d2968f7a1d39cecd5d2062fe40c8ca5a0e6d5
         with:
           version: 22.x
 
