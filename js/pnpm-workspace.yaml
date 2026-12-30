@@ -5,3 +5,4 @@ allowBuilds:
 
 overrides:
   webpack: "5.76.1"
+  mermaid@11>katex: "^0.18.2"
